@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+{% block title %}Inicio | Empleados{% endblock %}
+
+{% block content %}
+
+<!-- CARRUSEL -->
+<section class="carousel" id="inicio">
+    <div class="carousel-item active">
+        <h1>Gestión de Empleados</h1>
+        <p>Optimiza el talento de tu empresa</p>
+    </div>
+    <div class="carousel-item">
+        <h1>Equipo Profesional</h1>
+        <p>Personas que hacen crecer tu negocio</p>
+    </div>
+    <div class="carousel-item">
+        <h1>Soluciones Empresariales</h1>
+        <p>Innovación, calidad y confianza</p>
+    </div>
+</section>
+
+<!-- EMPLEADOS -->
+<section class="container" id="empleados">
+    <h2>Nuestro Equipo</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Juan Pérez</h3>
+            <p>Desarrollador Backend</p>
+        </div>
+
+        <div class="card">
+            <h3>María López</h3>
+            <p>Diseñadora UX/UI</p>
+        </div>
+
+        <div class="card">
+            <h3>Carlos Gómez</h3>
+            <p>Administrador de Sistemas</p>
+        </div>
+    </div>
+</section>
+
+<!-- NOSOTROS -->
+<section class="about" id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p>
+        Somos una empresa enfocada en la gestión eficiente de empleados,
+        promoviendo el crecimiento profesional y el éxito organizacional.
+    </p>
+</section>
+
+{% endblock %}
